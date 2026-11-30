@@ -1,0 +1,22 @@
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local environment and editor settings
+.env
+.vscode/
+
+# Downloaded, derived, and potentially identifying data
+data/raw/
+data/processed/
+data/interim/
+data/modelo/
+*.jsonl
+*.pbix
+
+# Operating-system files
+Thumbs.db
+desktop.ini
